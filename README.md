@@ -38,7 +38,7 @@ A personal full-stack e-commerce project built with Angular, Hono, Cloudflare Wo
 
 ### Arbolado Escolar
 
-A collaborative university project built with React Native, Expo, FastAPI, and Supabase. I contributed to offline synchronization, data validation, species identification, and the initial integration of an AI assistant. [Case study](https://raizonvercelapp.vercel.app/en/projects/arbolado-escolar/) · [GitHub fork](https://github.com/Raizonkill/Proyecto-arborizaci-n)
+A collaborative university project built with React Native, Expo, FastAPI, and Supabase. I contributed to offline synchronization, data validation, species identification, and the initial integration of an AI assistant. [Case study](https://raizonvercelapp.vercel.app/en/projects/arbolado-escolar/) · [GitHub fork](https://github.com/Daniel-Castro-Dev/Proyecto-arborizaci-n)
 
 ## Connect with me
 
